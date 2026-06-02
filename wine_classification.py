@@ -18,7 +18,10 @@ X_train, X_test, y_train, y_test = train_test_split(
 )
 
 # 모델 생성
-model = RandomForestClassifier(random_state=42)
+model = RandomForestClassifier(
+    n_estimators=100,
+    random_state=42
+)
 
 # 모델 학습
 model.fit(X_train, y_train)
@@ -29,6 +32,7 @@ y_pred = model.predict(X_test)
 # 정확도 계산
 accuracy = accuracy_score(y_test, y_pred)
 
-print("Wine Classification")
+print("===== Wine Classification =====")
 print("Dataset Shape:", X.shape)
+print("Classes:", wine.target_names)
 print("Accuracy:", accuracy)
