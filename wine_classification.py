@@ -36,3 +36,5 @@ print("===== Wine Classification =====")
 print("Dataset Shape:", X.shape)
 print("Classes:", wine.target_names)
 print("Accuracy:", accuracy)
+
+print("Number of Samples:", len(X))
